@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nautix · Your tank, read every minute</title>
+  <meta name="description" content="A probe that reads your aquarium water every minute and tells your phone the moment something drifts. Coming spring 2027.">
+  <meta name="theme-color" content="#FAF9F5">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- ===== NAV ===== -->
+  <header class="nav">
+    <div class="wrap nav-in">
+      <a class="wordmark" href="#top" aria-label="Nautix, back to top">Nautix</a>
+      <a class="btn btn-pink btn-sm" href="#hero-email">Get on the list</a>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ===== HERO + WAITLIST ===== -->
+    <section class="hero" id="top">
+      <div class="wrap">
+        <h1 class="display">Ammonia: <span class="teal">0.02.</span><br> You&rsquo;d never have known.</h1>
+        <div class="hero-copy">
+          <p class="lede">A probe sits in the water and reads it every minute. Your phone hears about it the moment something drifts. Ships spring 2027.</p>
+          <form class="join" data-waitlist action="#" novalidate
+            data-msg-empty="Need an email first."
+            data-msg-invalid="That doesn't look like an email."
+            data-msg-error="That didn't go through. Try again in a sec."
+            data-label-loading="Adding you&hellip;">
+            <div class="join-row">
+              <label class="sr" for="hero-email">Email address</label>
+              <input id="hero-email" type="email" name="email" autocomplete="email" inputmode="email" placeholder="you@email.com" aria-describedby="hero-msg" spellcheck="false">
+              <button class="btn btn-pink" type="submit"><span class="btn-label">Get on the list</span></button>
+            </div>
+            <p class="join-msg" id="hero-msg" role="status" aria-live="polite"></p>
+            <div class="join-done" hidden tabindex="-1">
+              <p class="done-title">You&rsquo;re in.</p>
+              <p class="done-sub">One email to <span data-email></span> when it ships, nothing before.</p>
+            </div>
+            <p class="fine">One email when it ships. That&rsquo;s it.</p>
+          </form>
+        </div>
+      </div>
+      <!-- Signature move 1: Gus leaves the section and swims into the next one -->
+      <img class="gus" src="assets/betta-cut.webp" alt="Gus, a blue and pink betta fish, swimming left" width="684" height="591" fetchpriority="high">
+    </section>
+
+    <!-- ===== LIVE READINGS (flat cyan) ===== -->
+    <section class="live" id="live">
+      <div class="wrap">
+        <h2 class="title">Right now, in Gus&rsquo;s tank in Leeds.</h2>
+        <!-- Signature move 2: the readings are the typography -->
+        <div class="readings">
+          <div class="reading">
+            <p class="num">27.4<span class="unit">&deg;</span></p>
+            <p class="cap">Water temp. Bettas like 24 to 28.</p>
+          </div>
+          <div class="reading">
+            <p class="num">0.02</p>
+            <p class="cap">Ammonia, ppm. Worry above 0.25.</p>
+          </div>
+          <div class="reading">
+            <p class="num">86<span class="unit">%</span></p>
+            <p class="cap">Water level. Topped up Tuesday.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== HARDWARE ===== -->
+    <section class="hardware" id="hardware">
+      <div class="wrap hw-grid">
+        <div class="hw-head">
+          <h2 class="title">A puck and a wand. That&rsquo;s the kit.</h2>
+          <svg class="kit" viewBox="0 0 640 400" role="img" aria-label="Flat drawing of the hub puck with a pink status ring, and the probe wand standing in water">
+            <!-- water -->
+            <rect x="0" y="230" width="640" height="170" fill="#CFEAEE"/>
+            <rect x="0" y="228" width="640" height="5" fill="#0A6B7C"/>
+            <!-- hub puck, 3/4 view: side wall, then top face and ring -->
+            <path d="M40 240v-46h260v46c0 30-58 54-130 54S40 270 40 240z" fill="#14130F"/>
+            <ellipse cx="170" cy="194" rx="130" ry="54" fill="#14130F"/>
+            <ellipse cx="170" cy="194" rx="112" ry="44" fill="none" stroke="#F2B5D4" stroke-width="12"/>
+            <ellipse cx="170" cy="194" rx="82" ry="30" fill="#FAF9F5"/>
+            <ellipse cx="170" cy="194" rx="9" ry="4" fill="#14130F"/>
+            <!-- probe wand -->
+            <rect x="470" y="40" width="34" height="300" rx="17" fill="#14130F"/>
+            <rect x="470" y="286" width="34" height="54" rx="17" fill="#0A6B7C"/>
+            <circle cx="487" cy="56" r="40" fill="#F2B5D4" stroke="#14130F" stroke-width="7"/>
+            <rect x="455" y="338" width="64" height="12" rx="6" fill="#14130F"/>
+          </svg>
+        </div>
+        <ol class="parts">
+          <li><b>Status ring.</b> Pink when something drifts.</li>
+          <li><b>USB-C.</b> Hub power.</li>
+          <li><b>2.4 GHz radio.</b> Keeps logging if wifi drops.</li>
+          <li><b>Sensor tip.</b> Temp, NH&#8323;, TDS pins.</li>
+          <li><b>Level window.</b> Reads the waterline.</li>
+          <li><b>Suction mount.</b> Holds to the glass.</li>
+        </ol>
+        <dl class="specs">
+          <div><dt>Sensing</dt><dd>Temperature, NH&#8323;, TDS, water level</dd></div>
+          <div><dt>Sample interval</dt><dd>60 s</dd></div>
+          <div><dt>Connectivity</dt><dd>2.4 GHz wifi</dd></div>
+          <div><dt>Hub power</dt><dd>USB-C</dd></div>
+          <div><dt>Hub diameter</dt><dd>&asymp;90 mm</dd></div>
+          <div><dt>Hub height / probe length</dt><dd>TBC</dd></div>
+          <div><dt>Water</dt><dd>Fresh only. Reef probe later</dd></div>
+          <div><dt>Tanks per app</dt><dd>Several. One hub each</dd></div>
+          <div><dt>Offline</dt><dd>Hub logs, then syncs</dd></div>
+          <div><dt>Ships</dt><dd>Spring 2027</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ===== FEATURES: CONTROLS + FILTRATION ===== -->
+    <section class="features" id="features">
+      <div class="wrap">
+        <article class="feature">
+          <figure class="photo">
+            <img src="assets/betta-eye-896.webp" alt="Close-up of Gus's face and eye" width="382" height="278">
+            <figcaption>he eats like it&rsquo;s a competition</figcaption>
+          </figure>
+          <div class="feature-text">
+            <h3>Filter down for feeding. From the sofa.</h3>
+            <p>Feeding mode drops the flow so pellets sink instead of shooting into the intake. Twenty minutes later it turns itself back up.</p>
+            <p class="status">Flow 20% &rarr; 60%, back to auto in 20 min.</p>
+          </div>
+        </article>
+        <article class="feature flip">
+          <figure class="photo tall">
+            <img src="assets/bubbles-col-896.webp" alt="A column of bubbles rising from the filter through the plants" width="627" height="840">
+          </figure>
+          <div class="feature-text">
+            <h3>Ammonia goes up. So does the filter.</h3>
+            <p>Flow follows what the probe reads. Quiet hours keep it to a murmur from 22:00 to 07:00. It also remembers when you last rinsed the sponge, which is more than most of us can say.</p>
+            <p class="status">Sponge last rinsed 12 days ago.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== THE 30-DAY AMMONIA CHART ===== -->
+    <section class="chart-sec" id="data">
+      <div class="wrap">
+        <div class="chart-head">
+          <h2 class="title">Thirty days of ammonia. One bad one.</h2>
+          <p class="body">Day 19, the sponge clogged and ammonia climbed. The filter saw it before anyone looked, raised the flow, and the tank was back to 0.02 within days.</p>
+        </div>
+        <figure class="chart">
+          <div class="plot">
+            <svg viewBox="0 0 1000 400" preserveAspectRatio="none" role="img" aria-label="Line chart of ammonia in Gus's tank over 30 days. It sits near 0.02 ppm, spikes to 0.31 on day 19 when the sponge clogged, then returns to 0.02.">
+              <g class="grid">
+                <line x1="0" x2="1000" y1="400" y2="400"/>
+                <line x1="0" x2="1000" y1="285.7" y2="285.7"/>
+                <line x1="0" x2="1000" y1="171.4" y2="171.4"/>
+                <line x1="0" x2="1000" y1="57.1" y2="57.1"/>
+              </g>
+              <path class="flow" d="M0 160H620.7V60H724.1L758.6 160H1000"/>
+              <path class="area" d="M0 377.1L34.5 377.1L69 365.7L103.4 377.1L137.9 377.1L172.4 388.6L206.9 377.1L241.4 365.7L275.9 377.1L310.3 377.1L344.8 365.7L379.3 377.1L413.8 365.7L448.3 354.3L482.8 342.9L517.2 308.6L551.7 251.4L586.2 182.9L620.7 45.7L655.2 148.6L689.7 262.9L724.1 331.4L758.6 354.3L793.1 365.7L827.6 377.1L862.1 377.1L896.6 377.1L931 377.1L965.5 377.1L1000 377.1L1000 400L0 400Z"/>
+              <path class="line" d="M0 377.1L34.5 377.1L69 365.7L103.4 377.1L137.9 377.1L172.4 388.6L206.9 377.1L241.4 365.7L275.9 377.1L310.3 377.1L344.8 365.7L379.3 377.1L413.8 365.7L448.3 354.3L482.8 342.9L517.2 308.6L551.7 251.4L586.2 182.9L620.7 45.7L655.2 148.6L689.7 262.9L724.1 331.4L758.6 354.3L793.1 365.7L827.6 377.1L862.1 377.1L896.6 377.1L931 377.1L965.5 377.1L1000 377.1"/>
+              <line class="worry" x1="0" x2="1000" y1="114.3" y2="114.3"/>
+            </svg>
+            <span class="lab y" style="top:100%">0</span>
+            <span class="lab y" style="top:71.43%">0.10</span>
+            <span class="lab y" style="top:42.86%">0.20</span>
+            <span class="lab y" style="top:14.29%">0.30</span>
+            <span class="lab x" style="left:0%">Day 1</span>
+            <span class="lab x hide-sm" style="left:31.03%">Day 10</span>
+            <span class="lab x" style="left:65.52%">Day 20</span>
+            <span class="lab x" style="left:100%">Day 30</span>
+            <span class="lab worry-l" style="top:28.57%">Worry 0.25</span>
+            <span class="lab flow-l" style="left:3%;top:40%">Filter flow 60%</span>
+            <i class="dot" style="left:62.07%;top:11.43%"></i>
+            <span class="lab event" style="left:36%;top:47%"><b>Day 19 &middot; NH&#8323; 0.31</b>Sponge clogged. Flow auto-raised to 85%.</span>
+            <p class="note" style="left:73%;top:48%"><span>this was me on holiday</span><svg viewBox="0 0 120 70" aria-hidden="true"><path d="M8 56C40 62 78 44 96 10M96 10l-14 6M96 10l4 15"/></svg></p>
+            <span class="lab end" style="left:100%;top:94.29%">0.02</span>
+          </div>
+          <figcaption>Gus&rsquo;s tank, days 1 to 30. Solid: NH&#8323;. Dashed: filter flow.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ===== KEEPER'S LOG ===== -->
+    <section class="log-sec" id="log">
+      <div class="wrap log-grid">
+        <div class="log-head">
+          <h2 class="title">Gus&rsquo;s tank, last week.</h2>
+          <p class="meta">Keeper: me. Subject: Gus. Tank: 60 L, Leeds.</p>
+        </div>
+        <ol class="log">
+          <li><time>Sun 09:12</time><p>Water change, <b>30%</b>. Gus sulked.</p></li>
+          <li><time>Tue 03:00</time><p>Heater stuck on. <b>03:01</b> Phone buzzed.</p></li>
+          <li><time>Wed 18:40</time><p>NH&#8323; <b>0.31</b> &rarr; filter to <b>85%</b> on its own.</p></li>
+          <li><time>Thu 07:00</time><p>Lights on. Gus flared at his reflection again.</p></li>
+          <li><time>Sat 11:20</time><p>Rinsed the sponge. Nautix logged it. I wouldn&rsquo;t have.</p></li>
+          <li class="now"><time>Now 09:41</time><p>NH&#8323; <b>0.02</b> &middot; Temp <b>27.4&deg;</b> &middot; Gus: unbothered</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== NIGHT + ALERTS (flat navy) ===== -->
+    <section class="night" id="night">
+      <div class="wrap">
+        <p class="kicker">22:00 to 07:00, quiet hours</p>
+        <h2 class="title">Lights off at 10. Still reading at 4.</h2>
+        <div class="night-grid">
+          <figure class="photo tall">
+            <img src="assets/night-896.webp" alt="The dark tank at night, ferns and still water" width="896" height="1200">
+            <figcaption>Gus, 03:58. he sleeps. it doesn&rsquo;t.</figcaption>
+          </figure>
+          <div class="alert">
+            <p class="clock" aria-hidden="true">03:01</p>
+            <h3>Heater stuck on at 3:00. Your phone knows at 3:01.</h3>
+            <p>Every alert comes with the next step. &ldquo;Water&rsquo;s at 30.4&deg; and climbing. Unplug the heater.&rdquo;</p>
+            <p class="status">Temp 30.4&deg;C. Limit 28&deg;C. Next step: unplug heater.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SETUP IN 3 STEPS ===== -->
+    <section class="how" id="how">
+      <div class="wrap">
+        <h2 class="title">Ten minutes, and most of that is the box.</h2>
+        <ol class="steps">
+          <li>
+            <span class="step-n" aria-hidden="true">1</span>
+            <h3>Plug in</h3>
+            <p>Hub into the wall, probe into the water. It holds on with a suction cup.</p>
+          </li>
+          <li>
+            <span class="step-n" aria-hidden="true">2</span>
+            <h3>Pair</h3>
+            <p>Open the app and hold your phone near the hub. About a minute.</p>
+          </li>
+          <li>
+            <span class="step-n" aria-hidden="true">3</span>
+            <h3>Done</h3>
+            <p>First readings land straight away. First alert, hopefully never.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== FAQ ===== -->
+    <section class="faq" id="faq">
+      <div class="wrap faq-grid">
+        <h2 class="title">Questions</h2>
+        <div class="qa">
+          <details>
+            <summary>When does it ship?</summary>
+            <p>Spring 2027 is the plan. The list hears first.</p>
+          </details>
+          <details>
+            <summary>What will it cost?</summary>
+            <p>We&rsquo;ll post the price before orders open. Joining the list costs nothing and commits you to nothing.</p>
+          </details>
+          <details>
+            <summary>Does it work in saltwater?</summary>
+            <p>Freshwater first. Reef tanks need a different probe, and we&rsquo;d rather ship that one when it&rsquo;s right.</p>
+          </details>
+          <details>
+            <summary>Does it need wifi?</summary>
+            <p>Yes, 2.4 GHz. If the wifi drops, the hub keeps logging and catches up when it&rsquo;s back.</p>
+          </details>
+          <details>
+            <summary>Can I run more than one tank?</summary>
+            <p>Yes. We know how this goes. One hub per tank, all in the same app.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FINAL WAITLIST (flat pink) ===== -->
+    <section class="final" id="list">
+      <div class="wrap">
+        <p class="kicker">Ships spring 2027</p>
+        <h2 class="title">One email.<br> The day it ships.</h2>
+        <form class="join join-ink" data-waitlist action="#" novalidate
+          data-msg-empty="Need an email first."
+          data-msg-invalid="That doesn't look like an email."
+          data-msg-error="That didn't go through. Try again in a sec."
+          data-label-loading="Adding you&hellip;">
+          <div class="join-row">
+            <label class="sr" for="final-email">Email address</label>
+            <input id="final-email" type="email" name="email" autocomplete="email" inputmode="email" placeholder="you@email.com" aria-describedby="final-msg" spellcheck="false">
+            <button class="btn btn-ink" type="submit"><span class="btn-label">Get on the list</span></button>
+          </div>
+          <p class="join-msg" id="final-msg" role="status" aria-live="polite"></p>
+          <div class="join-done" hidden tabindex="-1">
+            <p class="done-title">You&rsquo;re in.</p>
+            <p class="done-sub">One email to <span data-email></span> when it ships, nothing before.</p>
+          </div>
+          <p class="fine">Gus has already signed up. Probably.</p>
+        </form>
+      </div>
+      <!-- Gus returns, entering from the edge of the pink block -->
+      <img class="fin" src="assets/betta-cut.webp" alt="" width="684" height="591">
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="foot">
+    <div class="wrap foot-in">
+      <p class="foot-mark">Nautix</p>
+      <p class="foot-copy">&copy; 2026 Nautix. Made for people who name their fish.</p>
+      <nav class="foot-nav" aria-label="Footer">
+        <a href="#">Privacy</a>
+        <a href="#">Contact</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
